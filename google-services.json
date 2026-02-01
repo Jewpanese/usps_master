@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "754080891938",
+    "firebase_url": "https://usps-13aaa.firebaseio.com",
+    "project_id": "usps-13aaa",
+    "storage_bucket": "usps-13aaa.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754080891938:android:d3f32855bb5b6f3857b67b",
+        "android_client_info": {
+          "package_name": "com.hauler.usps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "754080891938-e5srilp4c1r5crihuj036bivgv96mu52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfd7btHSuACDGET1H5W93A7zUoh4Kop-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "754080891938-e5srilp4c1r5crihuj036bivgv96mu52.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
